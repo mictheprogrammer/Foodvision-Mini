@@ -13,7 +13,7 @@ effnetb2, effnetb2_transforms = create_effnetb2_model(num_classes=len(class_name
 
 effnetb2.load_state_dict(
     torch.load(
-        f="/home/ming/work/pytorch-practice/foodvision_mini_demo/src/effnetb2_food_classifier.pt",
+        f="src/effnetb2_food_classifier.pt",
         map_location=torch.device("cpu"),
     )
 )
