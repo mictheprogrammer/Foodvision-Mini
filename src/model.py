@@ -1,5 +1,5 @@
 import torchvision
-from helper_functions import set_seeds
+from src.helper_functions import set_seeds
 from torch import nn
 
 
