@@ -30,7 +30,7 @@ title = "Foodvision Mini"
 description = "An EfficentnetB2 feature extractor model trained on 3 classes of food (pizza, steak and sushi)"
 article = "First project :D"
 demo = gr.Interface(
-    fn=predict,
+    fn=pred_fn,
     inputs=gr.Image(type="pil"),
     outputs=[
         gr.Label(num_top_classes=3, label="Predictions"),
