@@ -6,6 +6,7 @@ from src.model import create_effnetb2_model
 from timeit import default_timer as timer
 from typing import Tuple, Dict
 from pathlib import Path
+from functools import partial
 
 class_names = ["pizza", "steak", "sushi"]
 
@@ -19,6 +20,11 @@ effnetb2.load_state_dict(
 )
 
 example_list = [["examples/" + example] for example in os.listdir("examples")]
+
+
+def pred_fn(img):
+    return predict(effnetb2, img, effnetb2_transforms, class_names)
+
 
 title = "Foodvision Mini"
 description = "An EfficentnetB2 feature extractor model trained on 3 classes of food (pizza, steak and sushi)"
